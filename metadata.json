@@ -1,0 +1,6 @@
+{
+  "name": "CRE Transaction Heatmap & Outreach Engine",
+  "description": "An internal platform for commercial real estate to visualize proprietary transaction data, identify comparable assets, and generate personalized landlord outreach emails using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
